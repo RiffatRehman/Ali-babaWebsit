@@ -1,0 +1,573 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* dropdown ko box jesa style dena */
+.dropdown-menu {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 15px;
+  min-width: 350px !important;
+  height: inherit !important;
+}
+#iconSection {
+  padding-bottom: 80px !important; /* force gap */
+}
+
+.navbar a {
+  color: #ffffff !important;
+}
+
+.dropdown-item {
+  border-radius: 5px;
+}
+.dropdown-item:hover {
+  background-color: #f1f1f1;
+}
+
+/* Create Account Button (Pill Shape) */
+.btn-creataccount {
+      background-color: #F85606 !important;
+      color: #fff !important;
+      border: none !important;
+      padding: 10px 40px !important;   /* left/right padding zyada */
+      border-radius: 50rem !important; /* force pill shape */
+      font-size: 16px !important;
+      cursor: pointer;
+      transition: all 0.3s ease-in-out;
+      display: inline-block;
+    }
+
+    .btn-creataccount:hover {
+      background-color: rgb(247, 11, 11) !important;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    }
+
+/* Default custom orange button */
+.btn-org {
+  background-color: #F85606 !important;
+  color: #ffffff !important;
+  width: 330px !important;
+  border-radius: 50px !important;  /* yahan 50px ya 999px use karo */
+  padding: 10px 20px !important;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.btn-org:hover {
+  background-color: rgb(247, 11, 11) !important;
+  transform: translateY(-3px) !important;
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2) !important;
+}
+
+
+.flg {
+  color: green !important;
+}
+
+.dropddown-menu2 {
+  border: 1px solid #ddd !important;
+  border-radius: 10px!important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1)!important;
+  padding: 15px!important;
+  min-width: 250px!important;      /* minimum 250 */
+  width: min(350px, 90%)!important; /* 350px tak hi, lekin agar screen chhoti hai to 90% width */
+  max-width: 100%!important;       /* overflow block karega */
+}
+.cart-btn {
+  min-width: 200px!important;   
+}
+
+/* Tablet Screens */
+@media (max-width: 992px) {
+  .dropdown-menu {
+    min-width: 300px !important;
+  }
+  .btn-org {
+    width: 280px !important;
+    font-size: 15px !important;
+    padding: 8px 16px !important;
+  }
+}
+
+/* Mobile Screens */
+@media (max-width: 576px) {
+  .dropdown-menu {
+    min-width: auto !important;
+    width: 95% !important;    /* screen ke hisaab se */
+    max-width: 100% !important;
+  }
+  .btn-org {
+    width: 100% !important;   /* full width button */
+    font-size: 14px !important;
+    padding: 6px 12px !important;
+  }
+  .form-select,
+  .form-control {
+    width: 100% !important;
+    font-size: 14px !important;
+    padding: 6px 10px !important;
+  }
+}
+
+/* Fullscreen Form Overlay */
+ 
+
+.icon {
+margin-left: 30px;
+}
+
+.icon2 {
+margin-left: 50px;
+}
+
+.icon3 {
+margin-left: 50px;
+}
+.para1 a {
+  color: silver !important; /* Bootstrap blue */
+  text-decoration: underline; /* optional */
+}
+.para1{
+  color: silver !important;
+}
+.para1 a:hover {
+  color: #0056b3 !important;
+}
+/* Mobile screens */
+@media (max-width: 576px) {
+  /* Yahan jo CSS aap chahte ho wo likho */
+  .btn-creataccount {
+    font-size: 14px;
+    padding: 8px 15px;
+    
+  }
+
+  .dropdown-menu {
+    width: 95%;
+    max-width: 100%;
+  }
+}
+/* Info lines style */
+.info-line {
+  color: black;
+  margin: 2px 0;
+  transition: all 0.3s ease;
+  cursor: default;
+  font-size: 15px;
+    font-family: 'Segoe UI';
+}
+
+/* Hover effect */
+.info-line:hover {
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+  color: #c0c0c0; /* slightly brighter silver */
+}
+@media (max-width: 576px) {
+  .info-line {
+    font-size: 12px !important;
+  }
+}
+/*seacrh button*/
+ .srch{
+margin-left: -145px !important;
+width: 130px;
+background-color: #F85606 !important;
+color: #ffffff !important;
+ margin-top: 5px !important;
+ margin-bottom: 5px !important;
+ text-decoration: none !important;
+
+ }
+ /*camera button*/
+ .cemra{
+  margin-left: -160px !important;
+color: black !important;
+margin-top: 20px !important;
+font-size: 20px !important;
+  
+ }
+
+ .cemra:hover{
+ color: black !important;
+ }
+
+ /*hero-section background*/
+
+ 
+ /*hero-section back ground end */
+
+  /*hero-section bbutton frequently */
+ .blur-btn {
+  background: rgba(0,0,0,0.4);   /* halka dark */
+  backdrop-filter: blur(6px);    /* blur effect */
+  -webkit-backdrop-filter: blur(6px);
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: all 0.3s ease;
+}
+
+.blur-btn:hover {
+  background: rgba(0,0,0,0.6);
+  transform: translateY(-2px);
+}
+
+  /*hero-section bbutton frequently end */
+ 
+ /* Card Section Start */
+.card-section {
+  background-color: rgb(77, 13, 13) !important;
+  padding: 60px 0 !important;
+}
+
+.card {
+  background-color: transparent !important;
+  color: #fff !important;
+  height: 350px !important;   /* fixed height */
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card content alignment */
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;   /* vertical center */
+  align-items: flex-start;   /* left align text */
+  padding: 20px !important;
+  text-align: left;          /* text bhi left aligned */
+}
+
+/* Hover effect */
+.card:hover {
+  background-color: rgba(255, 215, 0, 0.08) !important;
+  box-shadow: 0 2px 10px rgba(255, 215, 0, 0.25);
+}
+.icon-circle:hover{
+color: #ff5e00;  /* golden icon */
+}
+
+/* Circle behind icon */
+.icon-circle {
+  width: 65px;   /* circle size bara */
+  height: 65px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1); /* halka transparent */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  font-size: 28px; /* icon ka size bara */
+}
+
+/* Card Heading */
+.card-title {
+  font-weight: 700;   /* heading ko bold */
+  font-size: 1.3rem;  /* thoda bara size */
+}
+
+
+/* Card Section End */
+
+/* Calculation section start*/
+.heading-1 {
+  font-size: 3rem !important;
+}
+
+.line-container {
+  width: 5px;
+  height: 50px;
+  background-color: silver;
+  border-radius: 2px;
+}
+
+.item-qty{
+  color: #ff5e00 !important;
+   font-size: 2rem !important;
+}
+/* Calculation section end*/
+
+/*-- Icon Slider start*/
+.icon-circlesilder {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+   border: 2px solid silver;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.icon-circlesilder i {
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.icon-circlesilder p {
+  margin: 0;
+  font-size: 0.8rem;
+}
+
+.icon-circlesilder:hover {
+  border: 2px solid #ff5e00;  /* hover border color */
+   
+}
+
+ /*-- Icon Slider End*/
+
+
+  /*-- Country flag start*/
+ /* Wrapper for circle + text */
+.icon-circle-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Circle styling */
+.icon-circleCountry-flag {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #fff; /* White background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border 0.3s ease, transform 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.icon-circleCountry-flag img.flag-img {
+  width: 50%;
+  height: auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+ 
+
+
+/* Country name below circle */
+.icon-circle-wrapper p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Hover Effect */
+.icon-circleCountry-flag:hover {
+  border: 2px solid orange;
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .icon-circleCountry-flag {
+    width: 80px;
+    height: 80px;
+  }
+
+  .icon-circleCountry-flag img.flag-img {
+    width: 60%;
+  }
+
+  .icon-circle-wrapper p {
+    font-size: 0.8rem;
+  }
+}
+
+/*-- Country flag End*/
+
+.custom-section {
+  background-color: #DCDCDC;/* dark silver / gray */
+  color: black; /* optional: white text for contrast */
+  padding: 50px 0; /* optional: adjust vertical padding */
+  border-radius: 8px; /* optional: rounded corners */
+   padding: 60px 0; /* top and bottom spacing */
+  margin-top: 20px; /* space from top of page */
+}
+
+.slider-thumb {
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: border 0.3s;
+  }
+
+  .slider-thumb:hover {
+    border: 2px solid #ff6600; /* Highlight on hover */
+  }
+
+  .main-img {
+    width: 100%;
+    height: auto;
+  }
+/*--product silder*/
+.slider-column {
+  position: relative;
+  max-width: 550px;
+  margin: auto;
+}
+
+
+
+.top-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.bottom-slider {
+  overflow-x: auto;
+  padding: 5px 0;
+  scroll-behavior: smooth;
+}
+
+.slider-thumb {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 5px;
+  transition: border 0.3s;
+}
+
+.slider-thumb:hover,
+.slider-thumb.active {
+  border: 2px solid #007bff;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0,0,0,0.4);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.prev {
+  left: -10px;
+}
+
+.next {
+  right: -10px;
+}
+
+.miniheading{
+  margin-right: 100px !important;
+}
+
+ /* Common Box Style */
+.shadow-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Main Image */
+.top-image img,
+.top-img img,
+.bottom-img img,
+.column-2 img {
+  background: #fff;
+  padding: 8px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Grid images of Column 2 */
+.box-img {
+  background: #fff;
+  padding: 6px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Thumbnails Container */
+.bottom-slider {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Thumbnails Images */
+.slider-thumb {
+  width: 60px;          /* Fixed size */
+  height: 60px;         /* Fixed size */
+  object-fit: cover;    /* Crop fit */
+  background: #fff;
+  padding: 4px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Active Thumbnail */
+.slider-thumb.active {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0,123,255,0.4);
+}
+
+/* Hover Effect */
+.slider-thumb:hover {
+  transform: scale(1.05);
+}
+
+/* 1030px ke niche columns full width aur text adjust */
+@media (max-width: 1030px) {
+  .custom-section .col-md-4 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* Section heading */
+  .custom-section .section-heading {
+    font-size: 1.8rem; /* chhota */
+    text-align: center;
+  }
+
+  /* Column titles (Top ranking, New arrivals, Featured selections) */
+  .custom-section h5.fs-3 {
+    font-size: 1.3rem;
+  }
+
+  /* Sub-headings */
+  .custom-section h4 {
+    font-size: 1.2rem;
+  }
+
+  /* Paragraphs */
+  .custom-section p {
+    font-size: 0.9rem;
+  }
+}
+
+
+
